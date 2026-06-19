@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; }
+body {
+  margin: 0; padding: 0;
+  background: #F8FAFF;
+  font-family: 'DM Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+input, button, a, select, textarea { font-family: 'DM Sans', sans-serif; }
+input::placeholder, textarea::placeholder { color: #94a3b8; }
+::-webkit-scrollbar { height: 3px; width: 4px; }
+::-webkit-scrollbar-thumb { background: #BFDBFE; border-radius: 4px; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.5} }
+.modal-card { animation: slideUp 0.25s ease-out; }
+@keyframes slideUp { from{transform:translateY(30px);opacity:0} to{transform:translateY(0);opacity:1} }
